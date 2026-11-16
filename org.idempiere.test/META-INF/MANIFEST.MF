@@ -6,6 +6,7 @@ Bundle-Version: 11.0.0.qualifier
 Bundle-Vendor: iDempiere
 Automatic-Module-Name: org.idempiere.test
 Import-Package: net.sf.jasperreports.export,
+ org.adempiere.pipo2,
  org.adempiere.report.jasper,
  org.assertj.core.api;version="3.22.0",
  org.assertj.core.api.junit.jupiter;version="3.22.0",
